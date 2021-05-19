@@ -1,0 +1,1 @@
+It would be great to identify the border between CMS app code and data access. If I could find where the CMS says “execute this SQL,” maybe whatever handles the SQL could process it with PartiQL.
